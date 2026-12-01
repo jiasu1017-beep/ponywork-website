@@ -1,0 +1,82 @@
+<div class="wrap">
+  <div class="intro">
+    <h1>使用文档</h1>
+    <p>从第一次启动，到把每天一起用的软件整理成集合。</p>
+    <label class="search">搜索文档 <input type="search" data-search placeholder="例如：添加应用、关机、备份"></label>
+    <p data-search-status role="status"></p>
+  </div>
+  <div class="help-layout">
+    <nav class="help-nav" aria-label="文档章节">
+      <h2>文档章节</h2>
+      <a href="#start">安装与入门</a>
+      <a href="#apps">工作区设置</a>
+      <a href="#remote">远程与云端</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="prose help-body">
+      <section id="start" data-search-item>
+        <h2>安装与首次启动</h2>
+        <ol>
+          <li>在 Windows 64 位电脑上打开<a href="download.html">下载页</a>，保存 Windows 完整包。</li>
+          <li>在文件资源管理器中右击 ZIP，选择「全部解压缩」，把文件放入自己有写入权限的固定目录。</li>
+          <li>打开解压后的文件夹，双击 <code>PonyWork.exe</code>。保留同目录的 DLL、插件目录和更新程序。</li>
+        </ol>
+        <p>打开「应用管理」，添加一个每天都会打开的文件夹，再双击列表条目启动它。本地应用管理可以直接使用。</p>
+        <p><a href="#apps">下一章：设置工作区</a></p>
+      </section>
+      <section id="apps" data-search-item>
+        <h2>添加应用、文件和文件夹</h2>
+        <p>在「应用管理」中选择「添加应用」。选择「应用程序」可浏览可执行文件；选择「文件夹」「文档文件」或「网站链接」可把项目资料放进同一份清单。</p>
+        <p>已有许多软件时，选择「从注册表导入」，在识别结果中勾选需要的项目。未出现在结果中的便携软件可手动添加。「导入当前运行的应用」适合把手头正在使用的工具收进列表。</p>
+        <figure><img src="images/optimized/add-app.webp" loading="lazy" width="452" height="583" alt="旧版添加应用窗口中的资源类型与导入选项"><figcaption>添加应用操作示例，截图来自 v1.0.7。当前版本的按钮布局可能不同。</figcaption></figure>
+      </section>
+      <section id="organize" data-search-item>
+        <h2>按项目整理与排序</h2>
+        <p>在应用列表中按分类筛选，按「最近使用」或「使用次数」查看常用工具。选择「手动排序」可以按自己的工作顺序排列。</p>
+        <p>在集合管理页面点击「新建集合」，用工作场景命名，例如「每周例会」。为集合添加演示软件和资料目录。下次准备会议时，从集合启动这些资源。</p>
+      </section>
+      <section id="timer" data-search-item>
+        <h2>设置或取消定时关机</h2>
+        <p>打开「定时关机」，选择关机、重启或休眠。用「倒计时」设置一段时间，或用「指定时间」设置执行时刻，点击「开始定时」。在页面上可查看剩余时间，任务执行前可点「取消定时」。</p>
+        <p>定时器按设定时间执行。夜间计算或下载可能超时，设置前请保存文档，留足运行时间，并保持小马办公在运行。</p>
+      </section>
+      <section id="tray" data-search-item>
+        <h2>托盘与窗口设置</h2>
+        <p>在「设置」中启用「最小化到系统托盘」后，关闭窗口可以继续在后台运行。需要再次打开时，点击 Windows 通知区域的小马办公图标；图标可能在「显示隐藏的图标」中。要结束程序，使用托盘菜单里的退出选项。</p>
+        <p><a href="#start">上一章：安装与入门</a> · <a href="#remote">下一章：远程与云端</a></p>
+      </section>
+      <section id="remote" data-search-item>
+        <h2>连接远程电脑</h2>
+        <ol>
+          <li>先向设备管理员确认目标电脑已启用远程桌面，获取允许使用的主机地址、端口和 Windows 账号。</li>
+          <li>在「远程桌面」点击「添加连接」，填写连接名称、主机与端口并保存。</li>
+          <li>选择该条目，先点「测试连接」，再点「连接」，在 Windows 远程桌面窗口完成身份验证。</li>
+        </ol>
+        <p>测试结果反映连接可达性。登录失败时请核对远端账号与访问权限。跨网络使用 FRPC 中继需要已有服务配置及端口分配，可向设备管理员确认。</p>
+        <figure><img src="images/optimized/remote-large.webp" width="1120" height="760" loading="lazy" alt="远程设备列表与连接操作"><figcaption>远程桌面 · v1.2.0 隔离演示设备</figcaption></figure>
+      </section>
+      <section id="backup" data-search-item>
+        <h2>备份与恢复配置</h2>
+        <p>登录客户端，在「用户中心」的「云端配置」打开配置管理。勾选需要的应用、集合等内容，使用能区分设备和用途的名称上传。还原前先另存当前配置，再选中目标备份并点击「下载选中配置」。</p>
+        <p>跨电脑恢复后，确认应用和文件路径在新设备上有效。工作日志与备忘录通过各自的同步流程保存。配置备份记录资源入口，实际文档仍需自行备份。</p>
+      </section>
+      <section id="update" data-search-item>
+        <h2>升级到新版本</h2>
+        <p>保存工作，在客户端设置中检查更新，按更新窗口提示操作。手动更新时，从<a href="download.html">下载页</a>获取完整 ZIP，退出旧版所有实例后解压到单独目录，再运行新版并检查配置。版本差异可在<a href="changelog.html">更新日志</a>中查阅。</p>
+        <p><a href="#apps">上一章：工作区设置</a> · <a href="#faq">下一章：常见问题</a></p>
+      </section>
+      <section id="faq" data-search-item>
+        <h2>常见问题</h2>
+        <details><summary>启动时提示找不到 Qt DLL 怎么办？</summary><p>确认已完整解压 ZIP，并从解压后的目录运行。单独移动 EXE 或在压缩包预览中启动会导致程序找不到依赖。</p></details>
+        <details><summary>从另一台电脑恢复后，应用打不开怎么办？</summary><p>在文件资源管理器中确认软件或文档的实际位置，回到应用管理修改条目的路径，再次启动。</p></details>
+        <details><summary>下载打不开或中途失败怎么办？</summary><p>在下载页打开对应版本的 GitHub 发布记录，重新保存完整包。对照发布记录的 SHA-256 校验值检查完整性。仍有问题可提供版本号和报错文字给维护者。</p></details>
+        <p><a href="feedback.html">联系维护者反馈其他问题</a></p>
+        <p><a href="#remote">上一章：远程与云端</a></p>
+      </section>
+    </div>
+    <nav class="help-index" aria-label="操作索引"><h2>操作索引</h2>
+      <a href="#organize">集合与排序</a><a href="#timer">定时关机</a>
+      <a href="#tray">托盘设置</a><a href="#backup">备份恢复</a><a href="#update">软件升级</a>
+    </nav>
+  </div>
+</div>

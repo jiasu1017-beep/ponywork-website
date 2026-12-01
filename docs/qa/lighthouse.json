@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-30",
+  "browser": "Microsoft Edge 156.0.4314.58",
+  "os": "Windows 10 Pro 10.0.19045",
+  "baseline_commit": "07ad4ac",
+  "method": "Lighthouse 13.0.1 mobile simulated, localhost, 3 cold browser runs per version",
+  "before": [
+    {
+      "performance": 100,
+      "accessibility": 88,
+      "best-practices": 96,
+      "seo": 100,
+      "largest-contentful-paint": 971.9734,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 33.5
+    },
+    {
+      "performance": 100,
+      "accessibility": 88,
+      "best-practices": 96,
+      "seo": 100,
+      "largest-contentful-paint": 902.2296,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0
+    },
+    {
+      "performance": 99,
+      "accessibility": 88,
+      "best-practices": 96,
+      "seo": 100,
+      "largest-contentful-paint": 809.60933,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 97.76045
+    }
+  ],
+  "after": [
+    {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "largest-contentful-paint": 1254.0959,
+      "cumulative-layout-shift": 0.00125,
+      "total-blocking-time": 38
+    },
+    {
+      "performance": 96,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "largest-contentful-paint": 1235.7412,
+      "cumulative-layout-shift": 0.00125,
+      "total-blocking-time": 244.9353
+    },
+    {
+      "performance": 97,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "largest-contentful-paint": 1204.8004,
+      "cumulative-layout-shift": 0.00125,
+      "total-blocking-time": 196
+    }
+  ]
+}

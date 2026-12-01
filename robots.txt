@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jiasu1017-beep.github.io/ponywork-website/sitemap.xml

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://api.github.com; object-src 'none'; form-action 'none'; base-uri 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><title>用户反馈 · 小马办公</title><meta name="description" content="整理软件问题、兼容性反馈及产品建议，通过维护者公布的渠道联系。"><link rel="canonical" href="https://jiasu1017-beep.github.io/ponywork-website/feedback.html">
+<meta property="og:locale" content="zh_CN"><meta property="og:type" content="website"><meta property="og:site_name" content="小马办公">
+<meta property="og:title" content="用户反馈 · 小马办公"><meta property="og:description" content="整理软件问题、兼容性反馈及产品建议，通过维护者公布的渠道联系。"><meta property="og:url" content="https://jiasu1017-beep.github.io/ponywork-website/feedback.html">
+<meta property="og:image" content="https://jiasu1017-beep.github.io/ponywork-website/images/optimized/share.png"><meta property="og:image:alt" content="小马办公助手品牌图"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/optimized/logo.webp"><link rel="stylesheet" href="styles.css"><script defer src="site.js"></script><script defer src="feedback.js"></script></head>
+<body><a class="skip" href="#main">跳至正文</a><header class="top"><div class="wrap top-inner"><a class="brand" href="index.html"><img src="images/optimized/logo.webp" width="40" height="40" alt="">小马办公</a>
+<details class="mobile-menu"><summary>菜单</summary><nav aria-label="移动主导航"><a href="index.html">首页</a><a href="features.html">产品功能</a><a href="changelog.html">更新日志</a><a href="help.html">使用文档</a></nav></details>
+<nav id="global-nav" class="global-nav" aria-label="主导航"><a href="index.html">首页</a><a href="features.html">产品功能</a><a href="changelog.html">更新日志</a><a href="help.html">使用文档</a></nav>
+<div class="top-actions"><button type="button" class="theme-toggle" hidden aria-label="切换主题"><span aria-hidden="true">◐</span></button><a class="button compact" href="download.html">软件下载</a></div>
+</div></header><main id="main"><div class="wrap">
+  <div class="intro"><h1>反馈与建议</h1><p>说说你在做什么，哪一步遇到了问题，或希望小马办公怎样帮到你。</p></div>
+  <div class="prose section">
+    <section id="feedback-editor" hidden>
+      <h2>整理反馈草稿</h2>
+      <p>在这里整理后，可复制到 GitHub 或带入邮件。只有你在对应服务中确认发送，维护者才会收到。</p>
+      <form id="feedback-form" method="dialog">
+        <p><label for="kind">反馈类型</label><select id="kind"><option>使用问题</option><option>软件故障</option><option>兼容性问题</option><option>功能建议</option><option>官网问题</option></select></p>
+        <p><label for="subject">标题（必填）</label><input id="subject" type="text" required maxlength="80" placeholder="例如：从集合启动时找不到项目文件夹"></p>
+        <p><label for="description">问题或建议（必填）</label><textarea id="description" required maxlength="2400" rows="6" placeholder="你执行了哪些步骤？希望看到什么？实际发生了什么？"></textarea></p>
+        <p><label for="software-version">软件版本（选填）</label><input id="software-version" maxlength="32" placeholder="见客户端关于或更新页面"></p>
+        <p><label for="os-version">操作系统（选填）</label><input id="os-version" maxlength="64" placeholder="例如 Windows 11，64 位"></p>
+        <button class="button" type="submit">生成反馈草稿</button>
+      </form>
+      <div id="draft-actions" hidden>
+        <h3 id="draft-heading" tabindex="-1">检查草稿</h3>
+        <label for="feedback-draft">可复制的反馈正文</label><textarea id="feedback-draft" readonly rows="8"></textarea>
+        <p><button type="button" class="button secondary" id="copy-feedback">复制正文</button> <a class="button" id="draft-email" href="mailto:wintersjia@163.com">打开邮件客户端</a></p>
+      </div>
+      <p id="draft-status" role="status"></p>
+    </section>
+    <h2>选择反馈渠道</h2>
+    <p>无需注册小马办公账号，可直接发送邮件至 <a href="mailto:wintersjia@163.com">wintersjia@163.com</a>。若浏览器没有打开邮件应用，可复制地址和草稿到常用邮箱。截图可在邮件中自行附上。</p>
+    <p>愿意公开讨论时，可登录 GitHub，在项目的问题列表中查看类似报告或创建新问题。上传截图前，请遮盖账号、令牌、设备地址及工作文件信息。</p>
+    <p><a href="https://github.com/jiasu1017-beep/ponywork-website/issues">打开公开问题列表</a> · <a href="help.html#faq">查看常见问题</a></p>
+  </div>
+</div>
+</main>
+<footer><div class="wrap footer-inner"><div><a class="brand" href="index.html"><img src="images/optimized/logo.webp" width="40" height="40" alt="">小马办公</a><p>让工具服务于工作，让效率回归简单。</p></div><div><strong>产品</strong><a href="features.html">产品功能</a><a href="download.html">软件下载</a><a href="changelog.html">更新日志</a></div><div><strong>支持</strong><a href="help.html">使用文档</a><a href="help.html#faq">常见问题</a><a href="feedback.html" aria-current="page">用户反馈</a><a href="account.html">账户指南</a></div><div><strong>关于</strong><a href="about.html">关于与联系</a><a href="privacy.html">隐私说明</a><a href="terms.html">使用条款</a></div></div><div class="wrap copyright">© 小马办公 · PonyWork</div></footer></body></html>

@@ -1,179 +1,40 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>下载 - 小马办公</title>
-    <meta name="description" content="下载小马办公 v1.2.1 正式版 - 桌面办公助手">
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <header>
-        <nav class="navbar">
-            <div class="container">
-                <div class="logo">
-                    <h1>小马办公</h1>
-                    <span class="tagline">让工作更高效</span>
-                </div>
-                <ul class="nav-menu">
-                    <li><a href="index.html">首页</a></li>
-                    <li><a href="features.html">功能介绍</a></li>
-                    <li><a href="download.html" class="active">下载</a></li>
-                    <li><a href="about.html">关于</a></li>
-                </ul>
-            </div>
-        </nav>
-    </header>
-
-    <main>
-        <section class="page-header">
-            <div class="container">
-                <h1>下载中心</h1>
-                <p>获取最新版本，开始高效办公</p>
-            </div>
-        </section>
-
-        <section class="download-options">
-            <div class="container">
-                <h2>选择您的版本</h2>
-
-                <div class="download-card">
-                    <h3>🎉 PonyWork v1.2.1 正式版</h3>
-                    <p class="version-info">最新稳定版本 · 2026-11-30 发布</p>
-                    <p class="file-info">推荐大多数用户使用</p>
-                    <a href="https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.2.1/PonyWork-v1.2.1-win64.zip" class="btn btn-primary btn-large">下载安装包</a>
-                    <a href="https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.2.1/SHA256SUMS.txt">SHA-256 校验文件</a>
-                    <p id="download-count" style="margin-top: 12px; font-size: 14px; color: #666;" aria-live="polite">累计下载：加载中…</p>
-                    <p style="margin-top: 15px; font-size: 14px; color: #666;">文件大小: ~44MB | Windows 64位</p>
-                </div>
-
-                <div class="changelog">
-                    <h3>📝 更新日志</h3>
-                    <ul>
-                        <li><strong>v1.2.1</strong> - 2026-11-30 - 加密保存本机登录凭据，修复备份恢复关联，防止重复启动覆盖数据</li>
-                        <li><strong>v1.2.0</strong> - 2026-11-30 - 统一主要界面风格，改进紧凑窗口布局和远程连接状态显示</li>
-                        <li><strong>v1.1.4</strong> - 2026-11-26 - 加强备忘录云同步冲突保护与服务端写入校验</li>
-                        <li><strong>v1.1.3</strong> - 2026-11-19 - 改进远程桌面连通性检测与 FRPC 代理状态确认</li>
-                        <li><strong>v1.1.2</strong> - 2026-11-18 - 改进自动更新进度、取消操作和失败处理</li>
-                        <li><strong>v1.1.1</strong> - 2026-11-17 - 升级 FRPC TLS 连接和远程桌面端口配置</li>
-                        <li><strong>v1.0.9</strong> - 2026-09-08 - 优化启动性能，增强异步操作、远程桌面和推荐应用稳定性</li>
-                        <li><strong>v1.0.7</strong> - 2026-04-11 - Release发布迁移到ponywork-website仓库</li>
-                        <li><strong>v1.0.6</strong> - 2026-03-17 - 用户菜单反馈功能</li>
-                        <li><strong>v1.0.5</strong> - 2026-03-17 - 首个正式版本发布</li>
-                        <li><strong>v0.0.9</strong> - 2026-03-09 - AI图标生成功能增强</li>
-                        <li><strong>v0.0.8</strong> - 2026-03-05 - 底部快捷应用条</li>
-                        <li><strong>v0.0.7</strong> - 2026-02-xx - 设置界面改版</li>
-                    </ul>
-                </div>
-
-                <div class="download-card" style="margin-top: 40px;">
-                    <h3>📋 系统要求</h3>
-                    <div style="text-align: left; margin-top: 20px;">
-                        <p><strong>操作系统：</strong>Windows 7/8/10/11 (64位)</p>
-                        <p><strong>内存：</strong>至少 2GB 可用内存</p>
-                        <p><strong>磁盘空间：</strong>至少 100MB 可用空间</p>
-                        <p><strong>网络：</strong>用于AI功能和远程桌面连接</p>
-                    </div>
-                </div>
-
-                <div class="download-card" style="margin-top: 40px;">
-                    <h3>📦 安装说明</h3>
-                    <div style="text-align: left; margin-top: 20px;">
-                        <p><strong>步骤 1：</strong>下载安装包</p>
-                        <p><strong>步骤 2：</strong>解压文件</p>
-                        <p><strong>步骤 3：</strong>运行 PonyWork.exe</p>
-                        <p><strong>步骤 4：</strong>首次运行时会自动创建配置文件</p>
-                        <p><strong>步骤 5：</strong>在设置中配置AI模型和API Key（可选）</p>
-                    </div>
-                </div>
-
-                <div class="download-card" style="margin-top: 40px;">
-                    <h3>☁️ GitHub 下载</h3>
-                    <p style="margin: 15px 0;">也可以从 GitHub releases 页面下载最新版本</p>
-                    <a href="https://github.com/jiasu1017-beep/ponywork-website/releases" target="_blank" class="btn btn-secondary">访问 GitHub Releases</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>关于</h4>
-                    <p>小马办公 - 您的桌面办公助手</p>
-                    <p>版本: v1.2.1 正式版</p>
-                </div>
-                <div class="footer-section">
-                    <h4>链接</h4>
-                    <ul>
-                        <li><a href="features.html">功能介绍</a></li>
-                        <li><a href="download.html">下载中心</a></li>
-                        <li><a href="about.html">关于我们</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>联系方式</h4>
-                    <p>GitHub: @jiasu1017-beep</p>
-                    <p>微信公众号: 梁柱墙笔记</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024-2026 小马办公. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        (function () {
-            const assetName = 'PonyWork-v1.2.1-win64.zip';
-            const apiUrl = 'https://api.github.com/repos/jiasu1017-beep/ponywork-website/releases/tags/v1.2.1';
-            const cacheKey = 'ponywork-download-count-v1.2.1';
-            const cacheDuration = 30 * 60 * 1000;
-            const countElement = document.getElementById('download-count');
-
-            function showCount(count) {
-                countElement.textContent = '累计下载：' + Number(count).toLocaleString('zh-CN') + ' 次';
-            }
-
-            function showUnavailable() {
-                countElement.textContent = '下载统计暂不可用';
-            }
-
-            try {
-                const cached = JSON.parse(sessionStorage.getItem(cacheKey));
-                if (cached && Date.now() - cached.savedAt < cacheDuration && Number.isFinite(cached.count)) {
-                    showCount(cached.count);
-                    return;
-                }
-            } catch (error) {
-                sessionStorage.removeItem(cacheKey);
-            }
-
-            fetch(apiUrl)
-                .then(function (response) {
-                    if (!response.ok) {
-                        throw new Error('GitHub API request failed');
-                    }
-                    return response.json();
-                })
-                .then(function (release) {
-                    const asset = (release.assets || []).find(function (item) {
-                        return item.name === assetName;
-                    });
-
-                    if (!asset || !Number.isFinite(asset.download_count)) {
-                        throw new Error('Release asset not found');
-                    }
-
-                    sessionStorage.setItem(cacheKey, JSON.stringify({
-                        count: asset.download_count,
-                        savedAt: Date.now()
-                    }));
-                    showCount(asset.download_count);
-                })
-                .catch(showUnavailable);
-        }());
-    </script>
-</body>
-</html>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://api.github.com; object-src 'none'; form-action 'none'; base-uri 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><title>下载 Windows 版 · 小马办公</title><meta name="description" content="获取 Windows 64 位完整 ZIP、SHA-256 校验值、备用下载地址与解压运行说明。"><link rel="canonical" href="https://jiasu1017-beep.github.io/ponywork-website/download.html">
+<meta property="og:locale" content="zh_CN"><meta property="og:type" content="website"><meta property="og:site_name" content="小马办公">
+<meta property="og:title" content="下载 Windows 版 · 小马办公"><meta property="og:description" content="获取 Windows 64 位完整 ZIP、SHA-256 校验值、备用下载地址与解压运行说明。"><meta property="og:url" content="https://jiasu1017-beep.github.io/ponywork-website/download.html">
+<meta property="og:image" content="https://jiasu1017-beep.github.io/ponywork-website/images/optimized/share.png"><meta property="og:image:alt" content="小马办公助手品牌图"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/optimized/logo.webp"><link rel="stylesheet" href="styles.css"><script defer src="site.js"></script><script defer src="release-count.js"></script></head>
+<body><a class="skip" href="#main">跳至正文</a><header class="top"><div class="wrap top-inner"><a class="brand" href="index.html"><img src="images/optimized/logo.webp" width="40" height="40" alt="">小马办公</a>
+<details class="mobile-menu"><summary>菜单</summary><nav aria-label="移动主导航"><a href="index.html">首页</a><a href="features.html">产品功能</a><a href="changelog.html">更新日志</a><a href="help.html">使用文档</a></nav></details>
+<nav id="global-nav" class="global-nav" aria-label="主导航"><a href="index.html">首页</a><a href="features.html">产品功能</a><a href="changelog.html">更新日志</a><a href="help.html">使用文档</a></nav>
+<div class="top-actions"><button type="button" class="theme-toggle" hidden aria-label="切换主题"><span aria-hidden="true">◐</span></button><a class="button compact" href="download.html" aria-current="page">软件下载</a></div>
+</div></header><main id="main">
+<section class="wrap section intro">
+  <h1>下载小马办公</h1>
+  <p>Windows 64 位桌面应用。完整解压后，打开 PonyWork.exe 即可开始使用。</p>
+  <p><strong>v1.2.1 正式版</strong> · 2026-11-30 发布 · ZIP · 43.9 MiB</p>
+  <div class="actions"><a class="button" href="https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.2.1/PonyWork-v1.2.1-win64.zip" download>下载 Windows 64 位完整包</a>
+  <a class="button secondary" href="https://github.com/jiasu1017-beep/ponywork-website/releases/tag/v1.2.1">打开官方发布页</a></div>
+  <p data-count="v1.2.1" class="meta" aria-live="polite"></p>
+  <p>下载未开始？请在官方发布页的 Assets 列表中选择 <code>PonyWork-v1.2.1-win64.zip</code>。</p>
+</section>
+<section class="wrap section prose" id="install">
+  <h2>安装与升级</h2>
+  <ol><li>保存 ZIP 文件。可在下载目录用 PowerShell 核对下方 SHA-256。</li>
+  <li>手动升级前先备份数据，并通过托盘退出旧实例。将完整包解压到有写入权限的新文件夹。</li>
+  <li>保留同目录的 DLL、插件和 Updater，双击 PonyWork.exe 启动。</li></ol>
+  <p>已安装的用户也可在客户端设置页检查更新。<a href="help.html">阅读使用帮助</a></p>
+  <details><summary>校验下载文件</summary>
+    <p>在 ZIP 所在目录运行以下命令，将输出的 Hash 与下方值逐位核对。若有差异，请重新下载。</p>
+    <pre><code id="hash-command">Get-FileHash -Algorithm SHA256 .\PonyWork-v1.2.1-win64.zip</code></pre><button class="button secondary" type="button" data-copy="hash-command" hidden>复制校验命令</button><p role="status" data-copy-status></p>
+    <p><strong>SHA-256</strong><br><code class="digest">49b3cf88345e156419e659ff9ed1e56f8a2c20dac6aefd0ebfb538d2068870d4</code></p>
+    <a href="https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.2.1/SHA256SUMS.txt">下载 SHA-256 校验文件</a>
+  </details>
+</section>
+<section class="wrap section prose">
+  <h2>查找历史版本</h2>
+  <p>按发布日期浏览更新内容与对应安装包。旧版可能缺少后续的兼容性和安全修复。</p>
+  <a href="changelog.html">查看版本记录与历史下载</a>
+</section></main>
+<footer><div class="wrap footer-inner"><div><a class="brand" href="index.html"><img src="images/optimized/logo.webp" width="40" height="40" alt="">小马办公</a><p>让工具服务于工作，让效率回归简单。</p></div><div><strong>产品</strong><a href="features.html">产品功能</a><a href="download.html" aria-current="page">软件下载</a><a href="changelog.html">更新日志</a></div><div><strong>支持</strong><a href="help.html">使用文档</a><a href="help.html#faq">常见问题</a><a href="feedback.html">用户反馈</a><a href="account.html">账户指南</a></div><div><strong>关于</strong><a href="about.html">关于与联系</a><a href="privacy.html">隐私说明</a><a href="terms.html">使用条款</a></div></div><div class="wrap copyright">© 小马办公 · PonyWork</div></footer></body></html>

@@ -1,0 +1,27 @@
+<div class="wrap">
+  <div class="intro"><h1>反馈与建议</h1><p>说说你在做什么，哪一步遇到了问题，或希望小马办公怎样帮到你。</p></div>
+  <div class="prose section">
+    <section id="feedback-editor" hidden>
+      <h2>整理反馈草稿</h2>
+      <p>在这里整理后，可复制到 GitHub 或带入邮件。只有你在对应服务中确认发送，维护者才会收到。</p>
+      <form id="feedback-form" method="dialog">
+        <p><label for="kind">反馈类型</label><select id="kind"><option>使用问题</option><option>软件故障</option><option>兼容性问题</option><option>功能建议</option><option>官网问题</option></select></p>
+        <p><label for="subject">标题（必填）</label><input id="subject" type="text" required maxlength="80" placeholder="例如：从集合启动时找不到项目文件夹"></p>
+        <p><label for="description">问题或建议（必填）</label><textarea id="description" required maxlength="2400" rows="6" placeholder="你执行了哪些步骤？希望看到什么？实际发生了什么？"></textarea></p>
+        <p><label for="software-version">软件版本（选填）</label><input id="software-version" maxlength="32" placeholder="见客户端关于或更新页面"></p>
+        <p><label for="os-version">操作系统（选填）</label><input id="os-version" maxlength="64" placeholder="例如 Windows 11，64 位"></p>
+        <button class="button" type="submit">生成反馈草稿</button>
+      </form>
+      <div id="draft-actions" hidden>
+        <h3 id="draft-heading" tabindex="-1">检查草稿</h3>
+        <label for="feedback-draft">可复制的反馈正文</label><textarea id="feedback-draft" readonly rows="8"></textarea>
+        <p><button type="button" class="button secondary" id="copy-feedback">复制正文</button> <a class="button" id="draft-email" href="mailto:wintersjia@163.com">打开邮件客户端</a></p>
+      </div>
+      <p id="draft-status" role="status"></p>
+    </section>
+    <h2>选择反馈渠道</h2>
+    <p>无需注册小马办公账号，可直接发送邮件至 <a href="mailto:wintersjia@163.com">wintersjia@163.com</a>。若浏览器没有打开邮件应用，可复制地址和草稿到常用邮箱。截图可在邮件中自行附上。</p>
+    <p>愿意公开讨论时，可登录 GitHub，在项目的问题列表中查看类似报告或创建新问题。上传截图前，请遮盖账号、令牌、设备地址及工作文件信息。</p>
+    <p><a href="https://github.com/jiasu1017-beep/ponywork-website/issues">打开公开问题列表</a> · <a href="help.html#faq">查看常见问题</a></p>
+  </div>
+</div>

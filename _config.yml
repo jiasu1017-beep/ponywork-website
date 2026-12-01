@@ -1,0 +1,10 @@
+# GitHub Pages publishes the generated HTML and public assets.
+exclude:
+  - content
+  - tools
+  - data
+  - docs
+  - README.md
+  - DESIGN_SYSTEM.md
+  - OPTIMIZATION_REPORT.md
+  - RELEASE_NOTES_v1.0.9.md

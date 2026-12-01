@@ -1,0 +1,226 @@
+{
+  "latest": "v1.2.1",
+  "releases": [
+    {
+      "tag": "v1.2.1",
+      "date": "2026-11-30",
+      "name": "PonyWork-v1.2.1-win64.zip",
+      "size": 46025346,
+      "size_label": "43.9 MiB",
+      "sha256": "49b3cf88345e156419e659ff9ed1e56f8a2c20dac6aefd0ebfb538d2068870d4",
+      "url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.2.1/PonyWork-v1.2.1-win64.zip",
+      "checksum_url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.2.1/SHA256SUMS.txt",
+      "prerelease": false,
+      "notes": [
+        "使用当前 Windows 用户的 DPAPI 加密保存记住的登录密码和云会话令牌。升级后自动迁移旧设置。新版账户请求日志仅记录诊断所需的元数据。",
+        "修复从另一台设备恢复云备份时，集合中的应用或远程桌面引用可能指向错误记录的问题。恢复失败会保留本地原数据。老备份缺少关联信息时，界面会提示哪些引用无法恢复。",
+        "重复启动会唤起已打开的窗口，防止多个新版实例同时覆盖同一份本地数据。更新期间打开软件会先等待安装完成。",
+        "修复快速输入用户名时显示过期校验结果的问题。改密失败时显示对应原因，改密成功后可使用新密码重新登录。"
+      ],
+      "issues": []
+    },
+    {
+      "tag": "v1.2.0",
+      "date": "2026-11-30",
+      "name": "PonyWork-v1.2.0-win64.zip",
+      "size": 46013132,
+      "size_label": "43.9 MiB",
+      "sha256": "1bc282709a453dbfc413f43197afef75f94d72c6bf2b8219c5e38b9e719dc1e7",
+      "url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.2.0/PonyWork-v1.2.0-win64.zip",
+      "checksum_url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.2.0/SHA256SUMS.txt",
+      "prerelease": false,
+      "notes": [
+        "统一主窗口、功能页和常用对话框的浅色主题、图标、按钮和键盘焦点样式，改善高 DPI 下的界面显示。",
+        "调整工作日志、定时关机和远程桌面页面布局，将常用操作放在固定位置。远程桌面列表用圆点区分待检测、TCP 端口可达和不可达，同时保留状态文字及工具提示。",
+        "启动时将本地数据读取移到后台，窗口显示加载进度及失败原因。任务数据损坏时保留原始文件，并提示用户重试。",
+        "改进推荐列表刷新、AI 请求超时、FRPC 退出清理、云同步异常提示及更新包大小和路径校验。"
+      ],
+      "issues": []
+    },
+    {
+      "tag": "v1.1.4",
+      "date": "2026-11-26",
+      "name": "PonyWork-v1.1.4-win64.zip",
+      "size": 45992238,
+      "size_label": "43.9 MiB",
+      "sha256": "07174cba947a8823bcbbf0918681210f69fc00ba309c2f3c4266d0c5660a098d",
+      "url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.1.4/PonyWork-v1.1.4-win64.zip",
+      "checksum_url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.1.4/SHA256SUMS.txt",
+      "prerelease": false,
+      "notes": [
+        "备忘录云同步增加版本校验、删除标记持久化和冲突保留，避免并发修改相互覆盖。",
+        "改进本地备忘录保存失败时的数据回滚，并为有本地编辑的云端更新生成冲突副本。",
+        "客户端云端 API 改用 HTTPS，并对指定服务入口校验证书和限制重定向范围。",
+        "服务端同步写入采用事务和乐观版本校验，拒绝过期修改并保持整批数据一致。",
+        "补充云同步和服务端回归覆盖，修正推荐应用界面的相关细节。"
+      ],
+      "issues": []
+    },
+    {
+      "tag": "v1.1.3",
+      "date": "2026-11-19",
+      "name": "PonyWork-v1.1.3-win64.zip",
+      "size": 45948831,
+      "size_label": "43.8 MiB",
+      "sha256": "78c1d2eaeb80139d15e798b0f433ff0b4358cbdc2dc600ae8b01f7ad2590e3e6",
+      "url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.1.3/PonyWork-v1.1.3-win64.zip",
+      "checksum_url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.1.3/SHA256SUMS.txt",
+      "prerelease": false,
+      "notes": [
+        "改进远程桌面连接状态检测，分批探测连接端口，显示检测结果和详情，减少大量连接同时检测造成的卡顿。",
+        "FRPC 状态以本地管理接口确认代理注册结果，并区分连接中、已连接、错误和暂时无法确认等状态。",
+        "FRPC 状态接口使用本机回环地址、临时端口和随机密码；应用重启时可恢复现有 FRPC 进程的状态监测。",
+        "新增远程桌面端口探测与 FRPC 状态解析的回归覆盖。"
+      ],
+      "issues": []
+    },
+    {
+      "tag": "v1.1.2",
+      "date": "2026-11-18",
+      "name": "PonyWork-v1.1.2-win64.zip",
+      "size": 44042148,
+      "size_label": "42.0 MiB",
+      "sha256": "72c1137da75b10b2e40f63d36375d836998db6e311f0d11ccec775ff73d4ffb6",
+      "url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.1.2/PonyWork-v1.1.2-win64.zip",
+      "checksum_url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.1.2/SHA256SUMS.txt",
+      "prerelease": false,
+      "notes": [
+        "改进自动更新流程：下载、解压和备份阶段显示进度，取消操作会停止下载或请求终止准备任务。",
+        "更新助手显示安装文件替换进度，并跳过内容未变化的文件，减少不必要的写入。",
+        "防止重复触发下载或同时准备多个更新，改进失败处理和更新结果耗时记录。",
+        "修复更新进度窗口关闭行为，避免用户关闭窗口后后台更新操作状态不一致。"
+      ],
+      "issues": []
+    },
+    {
+      "tag": "v1.1.1",
+      "date": "2026-11-18",
+      "name": "PonyWork-v1.1.1-win64.zip",
+      "size": 44017462,
+      "size_label": "42.0 MiB",
+      "sha256": "014e5c21a575462c606c44ad60abae185b7562a6bcf62be66c0e6683f72b8628",
+      "url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.1.1/PonyWork-v1.1.1-win64.zip",
+      "checksum_url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.1.1/SHA256SUMS.txt",
+      "prerelease": false,
+      "notes": [
+        "随包 frpc.exe 升级至 v0.72.0，客户端改用 TOML 配置、令牌认证和经 CA 证书校验的 TLS，以连接当前 FRPS 服务。服务器端 frps 配置保持不变。",
+        "远程桌面设置增加 FRPS 内网映射端口与 RDP 公网访问端口。导出的 RDP 文件和同步到连接列表的地址使用公网端口。",
+        "FRPS 令牌由 Windows 凭据管理器保存，不再硬编码或上传到云端。启动时生成的本地 frpc.toml 包含令牌，请保护当前用户的配置目录和备份。",
+        "本机 FRPC 隧道配置不再被云端按用户保存的单份配置覆盖；修正 RDP 文件导出时端口参数传错的问题。"
+      ],
+      "issues": []
+    },
+    {
+      "tag": "v1.1.0",
+      "date": "2026-11-17",
+      "name": "PonyWork-v1.1.0-win64.zip",
+      "size": 42993089,
+      "size_label": "41.0 MiB",
+      "sha256": "07f9f13e354660f77a37874e1fd94fd4abe15b670d6d29d84a720c3742745018",
+      "url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.1.0/PonyWork-v1.1.0-win64.zip",
+      "checksum_url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.1.0/SHA256SUMS.txt",
+      "prerelease": false,
+      "notes": [
+        "修复失效 Token 的自动登录处理：认证失败时清理登录状态并允许重新登录；服务临时不可用时保留凭据。",
+        "修复新账号首次并发同步时查询早于数据库建表的问题，以及并发任务上传共用事务的问题。",
+        "配置、任务及备忘录保存仅在事务提交后确认成功，失败时整批回滚；保留备忘录类型 0。",
+        "后端隔离管理员与普通用户会话，修复越权访问、退出登录、账号禁用、会话过期和密码日志泄露问题。",
+        "移除可清空推荐应用的测试接口，阻止旧配置在服务重启时反复覆盖新数据。",
+        "修复中文及含空格安装路径下更新后无法自动重启的问题。",
+        "更新器在独立临时目录运行，支持替换自身及已加载的运行库；客户端优先启动更新包中的配套更新器。",
+        "文件替换或重启失败会记录失败结果，界面不再提前显示安装完成。",
+        "此次保持版本号 1.1.0，替换 GitHub 安装包；已安装 1.1.0 的用户不会收到同版本更新提示，请退出程序后手动下载并完整覆盖安装。",
+        "未修复的 v1.0.10 客户端仍使用旧更新器。首次升级可能无法自动重启，且可能留下旧 Updater.exe；建议退出程序后完整解压本次修订包，确保更新器一并替换。不要把旧客户端首次自动升级视为已全面修复。"
+      ],
+      "issues": []
+    },
+    {
+      "tag": "v1.0.10",
+      "date": "2026-11-15",
+      "name": "PonyWork-v1.0.10-win64.zip",
+      "size": 42994384,
+      "size_label": "41.0 MiB",
+      "sha256": "33ab88c45b16865ae1d96ad1873c7c89d9cc7c1355892804da6950b02493b237",
+      "url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.0.10/PonyWork-v1.0.10-win64.zip",
+      "checksum_url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.0.10/SHA256SUMS.txt",
+      "prerelease": false,
+      "notes": [
+        "修复云同步请求循环、同步时间点、失败重试和账号切换隔离问题；删除记录持久化，上传确认不覆盖后续编辑。",
+        "批量导入、删除、排序合并为一次保存，保存失败回滚；无变化数据不重复写盘。",
+        "合并界面刷新，复用应用条目和图标，保留列表选择状态。",
+        "首次 JSON 在后台读取、校验，损坏文件保留并提示重试；设置等页面按需加载。",
+        "Shell 图标异步提取、缓存及请求去重，避免旧请求更新已删除或已修改的条目。",
+        "远程桌面凭据和连接文件在后台准备，成功后才启动连接；账号切换和窗口关闭后阻止迟到的启动。",
+        "更新解压和递归备份移至工作线程，减少界面阻塞；修复异步回调和窗口生命周期问题。"
+      ],
+      "issues": []
+    },
+    {
+      "tag": "v1.0.9",
+      "date": "2026-09-08",
+      "name": "PonyWork-v1.0.9-win64.zip",
+      "size": 41562828,
+      "size_label": "39.6 MiB",
+      "sha256": "f0a8b4d620b5b110bd0096bf78618500c9d56780dbd65aa05d55e221ba74b80d",
+      "url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.0.9/PonyWork-v1.0.9-win64.zip",
+      "checksum_url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.0.9/SHA256SUMS.txt",
+      "prerelease": false,
+      "notes": [
+        "修复云同步请求循环、同步时间点、失败重试和账号切换隔离问题；删除记录持久化，上传确认不覆盖后续编辑。",
+        "批量导入、删除、排序合并为一次保存，保存失败回滚；无变化数据不重复写盘。",
+        "合并界面刷新，复用应用条目和图标，保留列表选择状态。",
+        "首次 JSON 在后台读取、校验，损坏文件保留并提示重试；设置等页面按需加载。",
+        "Shell 图标异步提取、缓存及请求去重，避免旧请求更新已删除或已修改的条目。",
+        "远程桌面凭据和连接文件在后台准备，成功后才启动连接；账号切换和窗口关闭后阻止迟到的启动。",
+        "更新解压和递归备份移至工作线程，减少界面阻塞；修复异步回调和窗口生命周期问题。"
+      ],
+      "issues": []
+    },
+    {
+      "tag": "v1.0.8",
+      "date": "2026-04-20",
+      "name": "PonyWork-v1.0.8-win64.zip",
+      "size": 43693148,
+      "size_label": "41.7 MiB",
+      "sha256": "311def7996fd406ed89e8cd9499c984b76cbd7b72986df473fa61a668c328eb6",
+      "url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.0.8/PonyWork-v1.0.8-win64.zip",
+      "checksum_url": "",
+      "prerelease": false,
+      "notes": [
+        "应用推荐功能: 新增推荐应用 Tab，支持查看并获取推荐应用安装/下载地址",
+        "后台管理: 管理员可在管理平台配置推荐应用列表（名称、分类、功能介绍、图标、下载地址）",
+        "多平台下载: 支持多个下载链接（Windows、macOS、Linux 等不同平台）",
+        "分类筛选: 支持按分类筛选推荐应用",
+        "应用卡片支持异步加载远程图标",
+        "优化应用详情对话框展示效果",
+        "优化卡片网格响应式布局",
+        "修复推荐应用管理页面的 API 响应格式问题",
+        "修复应用推荐加载逻辑，首次显示时自动从服务器刷新"
+      ],
+      "issues": [
+        "部分 AI 模型需要代理才能访问（如 OpenAI、Claude、Gemini）",
+        "建议使用国内 AI 服务（通义千问、讯飞星火、DeepSeek）以获得更好体验"
+      ]
+    },
+    {
+      "tag": "v1.0.7",
+      "date": "2026-04-11",
+      "name": "PonyWork-v1.0.7-win64.zip",
+      "size": 50479713,
+      "size_label": "48.1 MiB",
+      "sha256": "3bc47ad45b3077341f1b93652a545fd65b018a5c2f5d123b9f5e3eb0eff496d8",
+      "url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.0.7/PonyWork-v1.0.7-win64.zip",
+      "checksum_url": "",
+      "prerelease": false,
+      "notes": [
+        "Release 发布迁移到 ponywork-website 仓库",
+        "自动更新检查地址同步更新",
+        "代码优化和性能提升"
+      ],
+      "issues": [
+        "部分 AI 模型需要代理才能访问（如 OpenAI、Claude、Gemini）",
+        "建议使用国内 AI 服务（通义千问、讯飞星火、DeepSeek）以获得更好体验"
+      ]
+    }
+  ]
+}
