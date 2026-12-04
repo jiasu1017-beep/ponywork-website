@@ -15,8 +15,11 @@
 <section class="wrap section prose"><h2>版本记录</h2>
   <label class="search">搜索版本或更新内容<input type="search" data-search placeholder="输入版本号或功能名称"></label>
   <p data-search-status role="status" aria-live="polite"></p>
-  <details data-search-item id="v1.2.1" open>
-  <summary><strong>v1.2.1</strong> · <time datetime="2026-11-30">2026-11-30</time> · 推荐正式版</summary>
+  <details data-search-item id="v1.2.2" open>
+  <summary><strong>v1.2.2</strong> · <time datetime="2026-12-04">2026-12-04</time> · 推荐正式版</summary>
+  <ul><li>工作日志新增本地正文快录、连续记录和草稿自动保存恢复；记录按工作日期归档，并可查看最近日志及完整正文。</li><li>首次使用快录时，将旧任务安全备份并导入当前档案的独立 SQLite 日志库。原任务文件和云同步协议继续由原有入口管理；迁移失败时保留旧数据并支持重试。</li><li>修正工作日志的日期归属和区间统计，按完成日、有效创建日及已有更新时间确定旧任务日期，避免跨月和跨季度记录漏算或重复。</li><li>整理 AI 配置与请求处理，支持配置档案及复用客户端；诊断日志只保留必要的请求状态信息，不写入请求正文或模型响应。</li><li>设置、报告、工作日志及相关对话框调整为模块化实现，并补充隔离数据下的迁移、草稿恢复、日期统计和隐私回归覆盖。</li></ul>
+  <p><a href="https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.2.2/PonyWork-v1.2.2-win64.zip">下载 v1.2.2 完整包（40.2 MiB）</a> · <a href="https://github.com/jiasu1017-beep/ponywork-website/releases/tag/v1.2.2">原始发布说明</a></p></details><details data-search-item id="v1.2.1">
+  <summary><strong>v1.2.1</strong> · <time datetime="2026-11-30">2026-11-30</time> · 历史正式版</summary>
   <ul><li>使用当前 Windows 用户的 DPAPI 加密保存记住的登录密码和云会话令牌。升级后自动迁移旧设置。新版账户请求日志仅记录诊断所需的元数据。</li><li>修复从另一台设备恢复云备份时，集合中的应用或远程桌面引用可能指向错误记录的问题。恢复失败会保留本地原数据。老备份缺少关联信息时，界面会提示哪些引用无法恢复。</li><li>重复启动会唤起已打开的窗口，防止多个新版实例同时覆盖同一份本地数据。更新期间打开软件会先等待安装完成。</li><li>修复快速输入用户名时显示过期校验结果的问题。改密失败时显示对应原因，改密成功后可使用新密码重新登录。</li></ul>
   <p><a href="https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.2.1/PonyWork-v1.2.1-win64.zip">下载 v1.2.1 完整包（43.9 MiB）</a> · <a href="https://github.com/jiasu1017-beep/ponywork-website/releases/tag/v1.2.1">原始发布说明</a></p></details><details data-search-item id="v1.2.0">
   <summary><strong>v1.2.0</strong> · <time datetime="2026-11-30">2026-11-30</time> · 历史正式版</summary>
