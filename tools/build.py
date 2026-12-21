@@ -56,6 +56,8 @@ def render(page, release):
         meta = f'<base href="{urlsplit(BASE).path}"><meta name="robots" content="noindex">'
     else:
         body = (ROOT / "content" / (page + ".html")).read_text("utf-8")
+        if page == "features":
+            body = Template(body).substitute(tag=escape(release["tag"]), date=escape(release["date"]))
         if page == "index":
             body = Template(body).substitute(**{k: escape(str(release[k]), quote=True) for k in ("tag", "date", "size_label", "url")},
                 hero_large="images/optimized/workspace-large.webp",
