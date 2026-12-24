@@ -1,6 +1,27 @@
 {
-  "latest": "v1.3.0",
+  "latest": "v1.4.0",
   "releases": [
+    {
+      "tag": "v1.4.0",
+      "date": "2026-12-24",
+      "name": "PonyWork-v1.4.0-win64.zip",
+      "size": 140241518,
+      "size_label": "133.7 MiB",
+      "sha256": "b8a04af15dbc091326c5e0316dd2557ae7009381a662d77aac757359523b5aac",
+      "url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.4.0/PonyWork-v1.4.0-win64.zip",
+      "checksum_url": "https://github.com/jiasu1017-beep/ponywork-website/releases/download/v1.4.0/SHA256SUMS.txt",
+      "prerelease": false,
+      "notes": [
+        "新增文件夹标记。在「设置 → 文件夹标记」启用右键菜单后，可直接在 Windows 桌面和资源管理器中操作。Windows 11 请先点「显示更多选项」。",
+        "文件夹正面可显示一个 A–Z 字母或 0–9 数字。打开标记面板后，点选或按键即可设置，数字 0 也能独立使用。",
+        "七种颜色可与字符、优先级、完成状态和星标组合。多选文件夹时只修改选定属性，支持撤销最近一批修改和恢复原图标。",
+        "在「应用管理 → 文件夹标记」搜索路径、筛选字符或状态、按优先级排序，双击即可打开目录。标记保存在本机，无需登录。"
+      ],
+      "issues": [
+        "首版面向本机可写的普通文件夹。系统目录、网络共享、重解析点及已识别的 OneDrive 同步目录会跳过。小图标优先显示字符，完整属性可在标记面板查看。",
+        "标记会更新文件夹内隐藏的 desktop.ini。外部程序更改配置后，小马办公会跳过冲突项。跨盘移动文件夹或卸载前，建议先恢复原始图标。"
+      ]
+    },
     {
       "tag": "v1.3.0",
       "date": "2026-12-21",
